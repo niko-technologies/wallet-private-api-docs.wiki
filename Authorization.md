@@ -23,7 +23,7 @@ Content-type: application/json
 
 ## Creating signature
 
-Signature is created using `sha512` hash encoded in `base64` format.
+Signature is created using `sha512` hash encoded in `hex` format.
 
 Example of creating signature in Node.js:
 
