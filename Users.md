@@ -1,0 +1,37 @@
+
+## Create user
+
+| param                 | description                                           | type          |
+| --------------------- | ----------------------------------------------------- | ------------- |
+| email                 | user`s email                                          | sting         |
+| phone                 | user`s phone                                          | string        |
+| name                  | user`s full name (First Second)                       | string        |
+| requestedAmount       | top-up amount                                         | number        |
+| paymentCurrencyCode   | top-up currency                                       | string        |
+
+
+Request:
+
+```http
+POST /private-api/user
+
+Authorization: Bearer {{YOUR_PUBLIC_KEY}}
+X-Signature: {{CALCULATED_SIGNATURE}}
+Content-type: application/json
+
+{
+  "email": "john.doe@elegro.eu",
+  "phone": "+447700900594",
+  "name": "John Doe",
+  "requestedAmount": 100,
+  "paymentCurrencyCode": "USD"
+}
+```
+
+Response:
+
+```json
+{
+  "status": "success"
+}
+```
