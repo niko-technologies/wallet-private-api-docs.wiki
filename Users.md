@@ -15,8 +15,9 @@ Request:
 ```http
 POST /private-api/user
 
-Authorization: Bearer {{YOUR_PUBLIC_KEY}}
-X-Signature: {{CALCULATED_SIGNATURE}}
+Date: {{DATE_IN_MS}}
+X-API-KEY: {{YOUR_PUBLIC_KEY}}
+Authorization: Bearer {{CALCULATED_SIGNATURE}}
 Content-type: application/json
 
 {
