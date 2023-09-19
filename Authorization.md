@@ -11,7 +11,7 @@ The signature is not required, because no data will be changed or created during
 ```http
 POST /example/request
 
-Date: {{DATE}}
+Date: {{DATE_IN_MS}}
 X-API-KEY: {{YOUR_PUBLIC_KEY}}
 Authorization: Bearer {{CALCULATED_SIGNATURE}}
 Content-type: application/json
