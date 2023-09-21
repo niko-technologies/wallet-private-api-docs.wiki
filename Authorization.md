@@ -4,8 +4,6 @@
 
 Requests are authorized by adding `Authorization` header with `Bearer` token.
 
-The signature is not required, because no data will be changed or created during GET request, so we don't have to validate the request body and params.
-
 * Example of non-GET request with signature:
 
 ```http
