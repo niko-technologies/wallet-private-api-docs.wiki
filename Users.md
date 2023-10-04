@@ -2,12 +2,13 @@
 ## Create user
 
 | param                 | description                                           | type          |
-| --------------------- | ----------------------------------------------------- | ------------- |
-| email                 | user`s email                                          | sting         |
-| phone                 | user`s phone                                          | string        |
-| name                  | user`s full name (First Second)                       | string        |
-| requestedAmount       | top-up amount                                         | number        |
-| paymentCurrencyCode   | top-up currency                                       | string        |
+| --------------------- | ----------------------------------------------------- | ---------------- |
+| email                 | user`s email                                          | sting            |
+| phone                 | user`s phone                                          | string           |
+| name                  | user`s full name (First Second)                       | string           |
+| requestedAmount       | top-up amount                                         | number           |
+| paymentCurrencyCode   | top-up currency (EUR)                                 | string           |
+| toAddress             | destination crypto adress  (0x11...)                  | string.          |
 
 
 Request:
@@ -26,6 +27,7 @@ Content-type: application/json
   "name": "John Doe",
   "requestedAmount": 100,
   "paymentCurrencyCode": "USD"
+  "toAddress": "0x1111111111111111111111111111"
 }
 ```
 
