@@ -8,7 +8,7 @@
 | name                  | user`s full name (First Second)                       | string           |
 | requestedAmount       | top-up amount                                         | number           |
 | paymentCurrencyCode   | top-up currency (EUR)                                 | string           |
-| toAddress             | destination crypto adress  (0x11...)                  | string.          |
+| toAddress             | destination crypto adress  (0x11...)                  | string           |
 
 
 Request:
